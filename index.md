@@ -2,6 +2,12 @@
 title: GPC 한국어판
 layout: default
 ---
+
+이 프로젝트는 이전되었습니다.
+
+최신 문서를 확인하려면 [GitLab Project Configurator 번역](gpc.leopark.me) 으로 이동해주세요
+
+---
 ## Welcome to Gitlab Project Configurator
 
 GPC는 하나 이상의 Gitlab 프로젝트 설정을 자동으로 구성할 수 있도록 해줍니다.
